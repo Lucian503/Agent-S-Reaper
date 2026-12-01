@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-11-30 08:52:49 UTC",
+  "generated_at_utc": "2026-12-01 02:56:34 UTC",
   "practice_profile": "Solo PMHNP outpatient practice",
   "collection_goal": "Continuously collect and curate skills and tools that improve prior authorizations, clinical documentation, scheduling, billing readiness, and patient communication workflows.",
   "buckets": [
@@ -100,6 +100,14 @@
       "query": "medical scribe clinical documentation ai",
       "repos": [
         {
+          "full_name": "Gone2023/Medical-Scribe",
+          "html_url": "https://github.com/Gone2023/Medical-Scribe",
+          "description": "Medical scribe is a production-grade, real-time clinical AI scribe application designed to simplify medical documentation for healthcare providers. By listening to doctor-patient consultations, AscribeMD streams audio over WebSockets to transcribe speech in real time.",
+          "updated_at": "2026-11-30T18:22:02Z",
+          "stargazers_count": 0,
+          "language": "JavaScript"
+        },
+        {
           "full_name": "sohailahmed-bsrh/medi-scribe-sage",
           "html_url": "https://github.com/sohailahmed-bsrh/medi-scribe-sage",
           "description": "AI-powered medical documentation and clinical transcription assistant.",
@@ -114,14 +122,6 @@
           "updated_at": "2026-11-06T10:27:29Z",
           "stargazers_count": 0,
           "language": "Python"
-        },
-        {
-          "full_name": "Gone2023/Medical-Scribe",
-          "html_url": "https://github.com/Gone2023/Medical-Scribe",
-          "description": "Medical scribe is a production-grade, real-time clinical AI scribe application designed to simplify medical documentation for healthcare providers. By listening to doctor-patient consultations, AscribeMD streams audio over WebSockets to transcribe speech in real time.",
-          "updated_at": "2026-11-22T11:04:19Z",
-          "stargazers_count": 0,
-          "language": "JavaScript"
         },
         {
           "full_name": "Aregawit1/ClinicalScribe-AI",
