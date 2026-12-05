@@ -1,6 +1,6 @@
 # CHECK IN (PMHNP Skills + Tools Collector)
 
-- Generated: 2026-12-04 21:05:37 UTC
+- Generated: 2026-12-05 08:15:06 UTC
 - Practice Profile: Solo PMHNP outpatient practice
 
 ## 1) Mission
@@ -14,11 +14,11 @@ Continuously collect and curate skills and tools that improve prior authorizatio
 ## 3) Collected Tools (GitHub Signals)
 ### Prior Authorization + CoverMyMeds Adjacent Workflow Tools
 - Query: `prior authorization healthcare automation`
+- [ameer-agent-dev/n8n-healthcare-zero-phi-prior-auth](https://github.com/ameer-agent-dev/n8n-healthcare-zero-phi-prior-auth) | stars=0 | lang=Python | updated=2026-12-05T07:52:31Z | HIPAA-hardened 5-workflow on-premise n8n prior-authorization readiness engine with Mirth Connect, Ollama MedGemma, and NIH NLM.
 - [pniraj310/Prior-Authorization-Automation-A-Healthcare-Platform-for-Smart-Queues](https://github.com/pniraj310/Prior-Authorization-Automation-A-Healthcare-Platform-for-Smart-Queues) | stars=0 | lang=TypeScript | updated=2026-12-04T07:25:43Z | Prior-Authorization-Automation-A-Healthcare-Platform-for-Smart-Queues
 - [api-evangelist/silna](https://github.com/api-evangelist/silna) | stars=0 | lang=Unknown | updated=2026-11-01T01:29:17Z | Silna — independent third-party profile of a public API surface, by API Evangelist. Silna Health is a healthcare automation platform that handles prior authorizations, benefit checks, eligibility verification, and insurance monitoring upfront so providers can confirm patients are clear to receive care.
 - [api-evangelist/candid-health](https://github.com/api-evangelist/candid-health) | stars=0 | lang=Unknown | updated=2026-10-31T22:55:36Z | Candid Health — independent third-party profile of a public API surface, by API Evangelist. Candid Health is a medical billing automation platform providing REST APIs for submitting claims, checking real-time eligibility, managing encounters, processing remittances, handling prior authorizations, patient collections, credentialing, and full revenue
 - [api-evangelist/ruma-care](https://github.com/api-evangelist/ruma-care) | stars=1 | lang=Unknown | updated=2026-10-31T21:16:12Z | Ruma Care — independent third-party profile of a public API surface, by API Evangelist. Ruma Care is a healthcare software company that streamlines the prior authorization process for biologic and infusion medications in infusion clinics. Its AI-powered platform pulls patient and insurance data from electronic health records (EHRs) to identify paye
-- [api-evangelist/rhyme-fka-priorauthnow](https://github.com/api-evangelist/rhyme-fka-priorauthnow) | stars=0 | lang=Unknown | updated=2026-10-31T20:27:51Z | Rhyme (fka PriorAuthNow) — independent third-party profile of a public API surface, by API Evangelist. Rhyme (formerly PriorAuthNow) is a healthcare technology company that eliminates prior authorization burden by automating the exchange between payers and providers. Its platform delivers touchless prior authorization, gold carding (removing auth r
 
 ### EHR / FHIR Integration Libraries
 - Query: `fhir python ehr integration`

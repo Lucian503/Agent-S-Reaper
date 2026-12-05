@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-04 21:05:37 UTC",
+  "generated_at_utc": "2026-12-05 08:15:06 UTC",
   "practice_profile": "Solo PMHNP outpatient practice",
   "collection_goal": "Continuously collect and curate skills and tools that improve prior authorizations, clinical documentation, scheduling, billing readiness, and patient communication workflows.",
   "buckets": [
@@ -7,6 +7,14 @@
       "label": "Prior Authorization + CoverMyMeds Adjacent Workflow Tools",
       "query": "prior authorization healthcare automation",
       "repos": [
+        {
+          "full_name": "ameer-agent-dev/n8n-healthcare-zero-phi-prior-auth",
+          "html_url": "https://github.com/ameer-agent-dev/n8n-healthcare-zero-phi-prior-auth",
+          "description": "HIPAA-hardened 5-workflow on-premise n8n prior-authorization readiness engine with Mirth Connect, Ollama MedGemma, and NIH NLM.",
+          "updated_at": "2026-12-05T07:52:31Z",
+          "stargazers_count": 0,
+          "language": "Python"
+        },
         {
           "full_name": "pniraj310/Prior-Authorization-Automation-A-Healthcare-Platform-for-Smart-Queues",
           "html_url": "https://github.com/pniraj310/Prior-Authorization-Automation-A-Healthcare-Platform-for-Smart-Queues",
@@ -37,14 +45,6 @@
           "description": "Ruma Care \u2014 independent third-party profile of a public API surface, by API Evangelist. Ruma Care is a healthcare software company that streamlines the prior authorization process for biologic and infusion medications in infusion clinics. Its AI-powered platform pulls patient and insurance data from electronic health records (EHRs) to identify paye",
           "updated_at": "2026-10-31T21:16:12Z",
           "stargazers_count": 1,
-          "language": "Unknown"
-        },
-        {
-          "full_name": "api-evangelist/rhyme-fka-priorauthnow",
-          "html_url": "https://github.com/api-evangelist/rhyme-fka-priorauthnow",
-          "description": "Rhyme (fka PriorAuthNow) \u2014 independent third-party profile of a public API surface, by API Evangelist. Rhyme (formerly PriorAuthNow) is a healthcare technology company that eliminates prior authorization burden by automating the exchange between payers and providers. Its platform delivers touchless prior authorization, gold carding (removing auth r",
-          "updated_at": "2026-10-31T20:27:51Z",
-          "stargazers_count": 0,
           "language": "Unknown"
         }
       ]
