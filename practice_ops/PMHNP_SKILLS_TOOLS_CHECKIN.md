@@ -1,6 +1,6 @@
 # CHECK IN (PMHNP Skills + Tools Collector)
 
-- Generated: 2026-12-10 23:20:06 UTC
+- Generated: 2026-12-11 15:35:50 UTC
 - Practice Profile: Solo PMHNP outpatient practice
 
 ## 1) Mission
@@ -52,11 +52,11 @@ Continuously collect and curate skills and tools that improve prior authorizatio
 
 ### Scheduling + No-Show Reduction
 - Query: `medical appointment scheduling reminders`
+- [Vinay1213143/Healthcare-Appointment-No-Show-Predictor](https://github.com/Vinay1213143/Healthcare-Appointment-No-Show-Predictor) | stars=0 | lang=Python | updated=2026-12-11T12:55:33Z | A Machine Learning classification project that predicts the likelihood of patients missing scheduled medical appointments using patient demographics, appointment details, previous no-shows, and SMS reminders with Support Vector Machine (SVM).
 - [Thisurika/Medi-care](https://github.com/Thisurika/Medi-care) | stars=0 | lang=JavaScript | updated=2026-09-27T18:22:18Z | A modern healthcare management system that connects Patients, Doctors, and Administrators in one platform. Medicare simplifies appointment scheduling, medical record management, prescriptions, and medicine reminders while providing an efficient healthcare experience
 - [suryaprakash2088/HealthCare-Plus](https://github.com/suryaprakash2088/HealthCare-Plus) | stars=1 | lang=Kotlin | updated=2026-11-26T15:54:55Z | Patient healthcare native app with real-time appointment scheduling, encrypted telehealth video consultations, biometric security, Room offline medical records, medication reminders, and patient feedback.
 - [api-evangelist/klara](https://github.com/api-evangelist/klara) | stars=0 | lang=Unknown | updated=2026-10-30T13:23:18Z | Klara — independent third-party profile of a public API surface, by API Evangelist. Klara is a US healthcare patient-engagement and communication platform, now part of Modernizing Medicine (ModMed), that gives medical practices two-way secure messaging, patient texting, appointment reminders and scheduling, intake and forms, telemedicine, and autom
 - [Nanleeuwu/Medimate](https://github.com/Nanleeuwu/Medimate) | stars=0 | lang=JavaScript | updated=2026-10-07T10:46:14Z | A React Native mobile app for personal health monitoring, featuring blood pressure and blood sugar tracking, scheduled reminder notifications, and medical appointment scanning using AI OCR.
-- [Dells27/medical-appointment](https://github.com/Dells27/medical-appointment) | stars=0 | lang=C# | updated=2026-10-02T02:52:49Z | A web platform where patients can search for doctors by specialty, schedule appointments, and manage their medical history, while doctors manage their agenda, attend consultations, and document clinical notes. All automated with notifications, reminders, and a robust microservices system.
 
 ### Telehealth Workflow Support
 - Query: `telehealth workflow automation`
