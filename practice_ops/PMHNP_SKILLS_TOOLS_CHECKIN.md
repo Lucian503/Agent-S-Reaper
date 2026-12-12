@@ -1,6 +1,6 @@
 # CHECK IN (PMHNP Skills + Tools Collector)
 
-- Generated: 2026-12-11 15:35:50 UTC
+- Generated: 2026-12-12 09:51:28 UTC
 - Practice Profile: Solo PMHNP outpatient practice
 
 ## 1) Mission
@@ -16,9 +16,9 @@ Continuously collect and curate skills and tools that improve prior authorizatio
 - Query: `prior authorization healthcare automation`
 - [vishalvanjani/AI-Powered-Healthcare-Operations-Design-Automation-Using-n8n-main](https://github.com/vishalvanjani/AI-Powered-Healthcare-Operations-Design-Automation-Using-n8n-main) | stars=0 | lang=Unknown | updated=2026-11-26T10:23:35Z | Healthcare automation workflow built with n8n that handles insurance eligibility checks and prior authorization using LLMs, APIs, and webhook orchestration.
 - [ameer-agent-dev/n8n-healthcare-zero-phi-prior-auth](https://github.com/ameer-agent-dev/n8n-healthcare-zero-phi-prior-auth) | stars=0 | lang=Python | updated=2026-12-05T07:52:31Z | HIPAA-hardened 5-workflow on-premise n8n prior-authorization readiness engine with Mirth Connect, Ollama MedGemma, and NIH NLM.
-- [pniraj310/Prior-Authorization-Automation-A-Healthcare-Platform-for-Smart-Queues](https://github.com/pniraj310/Prior-Authorization-Automation-A-Healthcare-Platform-for-Smart-Queues) | stars=0 | lang=TypeScript | updated=2026-12-04T07:25:43Z | Prior-Authorization-Automation-A-Healthcare-Platform-for-Smart-Queues
 - [api-evangelist/silna](https://github.com/api-evangelist/silna) | stars=0 | lang=Unknown | updated=2026-11-01T01:29:17Z | Silna — independent third-party profile of a public API surface, by API Evangelist. Silna Health is a healthcare automation platform that handles prior authorizations, benefit checks, eligibility verification, and insurance monitoring upfront so providers can confirm patients are clear to receive care.
 - [api-evangelist/candid-health](https://github.com/api-evangelist/candid-health) | stars=0 | lang=Unknown | updated=2026-10-31T22:55:36Z | Candid Health — independent third-party profile of a public API surface, by API Evangelist. Candid Health is a medical billing automation platform providing REST APIs for submitting claims, checking real-time eligibility, managing encounters, processing remittances, handling prior authorizations, patient collections, credentialing, and full revenue
+- [api-evangelist/ruma-care](https://github.com/api-evangelist/ruma-care) | stars=1 | lang=Unknown | updated=2026-10-31T21:16:12Z | Ruma Care — independent third-party profile of a public API surface, by API Evangelist. Ruma Care is a healthcare software company that streamlines the prior authorization process for biologic and infusion medications in infusion clinics. Its AI-powered platform pulls patient and insurance data from electronic health records (EHRs) to identify paye
 
 ### EHR / FHIR Integration Libraries
 - Query: `fhir python ehr integration`
@@ -52,11 +52,11 @@ Continuously collect and curate skills and tools that improve prior authorizatio
 
 ### Scheduling + No-Show Reduction
 - Query: `medical appointment scheduling reminders`
+- [webdev282-sudo/MedSchedule-AI](https://github.com/webdev282-sudo/MedSchedule-AI) | stars=0 | lang=Jupyter Notebook | updated=2026-12-11T16:18:08Z | AI-powered medical appointment scheduling assistant with Google Calendar integration, waiting-list recovery, and automated email reminders.
 - [Vinay1213143/Healthcare-Appointment-No-Show-Predictor](https://github.com/Vinay1213143/Healthcare-Appointment-No-Show-Predictor) | stars=0 | lang=Python | updated=2026-12-11T12:55:33Z | A Machine Learning classification project that predicts the likelihood of patients missing scheduled medical appointments using patient demographics, appointment details, previous no-shows, and SMS reminders with Support Vector Machine (SVM).
 - [Thisurika/Medi-care](https://github.com/Thisurika/Medi-care) | stars=0 | lang=JavaScript | updated=2026-09-27T18:22:18Z | A modern healthcare management system that connects Patients, Doctors, and Administrators in one platform. Medicare simplifies appointment scheduling, medical record management, prescriptions, and medicine reminders while providing an efficient healthcare experience
 - [suryaprakash2088/HealthCare-Plus](https://github.com/suryaprakash2088/HealthCare-Plus) | stars=1 | lang=Kotlin | updated=2026-11-26T15:54:55Z | Patient healthcare native app with real-time appointment scheduling, encrypted telehealth video consultations, biometric security, Room offline medical records, medication reminders, and patient feedback.
 - [api-evangelist/klara](https://github.com/api-evangelist/klara) | stars=0 | lang=Unknown | updated=2026-10-30T13:23:18Z | Klara — independent third-party profile of a public API surface, by API Evangelist. Klara is a US healthcare patient-engagement and communication platform, now part of Modernizing Medicine (ModMed), that gives medical practices two-way secure messaging, patient texting, appointment reminders and scheduling, intake and forms, telemedicine, and autom
-- [Nanleeuwu/Medimate](https://github.com/Nanleeuwu/Medimate) | stars=0 | lang=JavaScript | updated=2026-10-07T10:46:14Z | A React Native mobile app for personal health monitoring, featuring blood pressure and blood sugar tracking, scheduled reminder notifications, and medical appointment scanning using AI OCR.
 
 ### Telehealth Workflow Support
 - Query: `telehealth workflow automation`

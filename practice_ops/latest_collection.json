@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-11 15:35:50 UTC",
+  "generated_at_utc": "2026-12-12 09:51:28 UTC",
   "practice_profile": "Solo PMHNP outpatient practice",
   "collection_goal": "Continuously collect and curate skills and tools that improve prior authorizations, clinical documentation, scheduling, billing readiness, and patient communication workflows.",
   "buckets": [
@@ -24,14 +24,6 @@
           "language": "Python"
         },
         {
-          "full_name": "pniraj310/Prior-Authorization-Automation-A-Healthcare-Platform-for-Smart-Queues",
-          "html_url": "https://github.com/pniraj310/Prior-Authorization-Automation-A-Healthcare-Platform-for-Smart-Queues",
-          "description": "Prior-Authorization-Automation-A-Healthcare-Platform-for-Smart-Queues",
-          "updated_at": "2026-12-04T07:25:43Z",
-          "stargazers_count": 0,
-          "language": "TypeScript"
-        },
-        {
           "full_name": "api-evangelist/silna",
           "html_url": "https://github.com/api-evangelist/silna",
           "description": "Silna \u2014 independent third-party profile of a public API surface, by API Evangelist. Silna Health is a healthcare automation platform that handles prior authorizations, benefit checks, eligibility verification, and insurance monitoring upfront so providers can confirm patients are clear to receive care.",
@@ -45,6 +37,14 @@
           "description": "Candid Health \u2014 independent third-party profile of a public API surface, by API Evangelist. Candid Health is a medical billing automation platform providing REST APIs for submitting claims, checking real-time eligibility, managing encounters, processing remittances, handling prior authorizations, patient collections, credentialing, and full revenue",
           "updated_at": "2026-10-31T22:55:36Z",
           "stargazers_count": 0,
+          "language": "Unknown"
+        },
+        {
+          "full_name": "api-evangelist/ruma-care",
+          "html_url": "https://github.com/api-evangelist/ruma-care",
+          "description": "Ruma Care \u2014 independent third-party profile of a public API surface, by API Evangelist. Ruma Care is a healthcare software company that streamlines the prior authorization process for biologic and infusion medications in infusion clinics. Its AI-powered platform pulls patient and insurance data from electronic health records (EHRs) to identify paye",
+          "updated_at": "2026-10-31T21:16:12Z",
+          "stargazers_count": 1,
           "language": "Unknown"
         }
       ]
@@ -222,6 +222,14 @@
       "query": "medical appointment scheduling reminders",
       "repos": [
         {
+          "full_name": "webdev282-sudo/MedSchedule-AI",
+          "html_url": "https://github.com/webdev282-sudo/MedSchedule-AI",
+          "description": "AI-powered medical appointment scheduling assistant with Google Calendar integration, waiting-list recovery, and automated email reminders.",
+          "updated_at": "2026-12-11T16:18:08Z",
+          "stargazers_count": 0,
+          "language": "Jupyter Notebook"
+        },
+        {
           "full_name": "Vinay1213143/Healthcare-Appointment-No-Show-Predictor",
           "html_url": "https://github.com/Vinay1213143/Healthcare-Appointment-No-Show-Predictor",
           "description": "A Machine Learning classification project that predicts the likelihood of patients missing scheduled medical appointments using patient demographics, appointment details, previous no-shows, and SMS reminders with Support Vector Machine (SVM).",
@@ -252,14 +260,6 @@
           "updated_at": "2026-10-30T13:23:18Z",
           "stargazers_count": 0,
           "language": "Unknown"
-        },
-        {
-          "full_name": "Nanleeuwu/Medimate",
-          "html_url": "https://github.com/Nanleeuwu/Medimate",
-          "description": "A React Native mobile app for personal health monitoring, featuring blood pressure and blood sugar tracking, scheduled reminder notifications, and medical appointment scanning using AI OCR.",
-          "updated_at": "2026-10-07T10:46:14Z",
-          "stargazers_count": 0,
-          "language": "JavaScript"
         }
       ]
     },
