@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-18 05:46:28 UTC",
+  "generated_at_utc": "2026-12-18 13:12:22 UTC",
   "practice_profile": "Solo PMHNP outpatient practice",
   "collection_goal": "Continuously collect and curate skills and tools that improve prior authorizations, clinical documentation, scheduling, billing readiness, and patient communication workflows.",
   "buckets": [
@@ -7,6 +7,22 @@
       "label": "Prior Authorization + CoverMyMeds Adjacent Workflow Tools",
       "query": "prior authorization healthcare automation",
       "repos": [
+        {
+          "full_name": "secure-traces-ai/healthcare-workflow-automation-research",
+          "html_url": "https://github.com/secure-traces-ai/healthcare-workflow-automation-research",
+          "description": "Research brief on healthcare workflow automation (scheduling, prior authorization, claims, documentation) and the security layer that decides whether it holds up at scale.",
+          "updated_at": "2026-12-18T12:07:41Z",
+          "stargazers_count": 0,
+          "language": "Unknown"
+        },
+        {
+          "full_name": "stack-overflow-survivor/n8n-healthcare",
+          "html_url": "https://github.com/stack-overflow-survivor/n8n-healthcare",
+          "description": "Three n8n GPT 4o agents automating patient discharge prior authorization and clinical trial recruitment",
+          "updated_at": "2026-12-18T10:43:04Z",
+          "stargazers_count": 0,
+          "language": "Unknown"
+        },
         {
           "full_name": "Kris0721/Prior-Authorization-Automation-A-Healthcare-Platform-for-Smart-Queues",
           "html_url": "https://github.com/Kris0721/Prior-Authorization-Automation-A-Healthcare-Platform-for-Smart-Queues",
@@ -30,22 +46,6 @@
           "updated_at": "2026-12-05T07:52:31Z",
           "stargazers_count": 0,
           "language": "Python"
-        },
-        {
-          "full_name": "api-evangelist/silna",
-          "html_url": "https://github.com/api-evangelist/silna",
-          "description": "Silna \u2014 independent third-party profile of a public API surface, by API Evangelist. Silna Health is a healthcare automation platform that handles prior authorizations, benefit checks, eligibility verification, and insurance monitoring upfront so providers can confirm patients are clear to receive care.",
-          "updated_at": "2026-11-01T01:29:17Z",
-          "stargazers_count": 0,
-          "language": "Unknown"
-        },
-        {
-          "full_name": "api-evangelist/candid-health",
-          "html_url": "https://github.com/api-evangelist/candid-health",
-          "description": "Candid Health \u2014 independent third-party profile of a public API surface, by API Evangelist. Candid Health is a medical billing automation platform providing REST APIs for submitting claims, checking real-time eligibility, managing encounters, processing remittances, handling prior authorizations, patient collections, credentialing, and full revenue",
-          "updated_at": "2026-10-31T22:55:36Z",
-          "stargazers_count": 0,
-          "language": "Unknown"
         }
       ]
     },
@@ -222,6 +222,14 @@
       "query": "medical appointment scheduling reminders",
       "repos": [
         {
+          "full_name": "Ramisarivelo/medirdv",
+          "html_url": "https://github.com/Ramisarivelo/medirdv",
+          "description": "MediRDV \u00b7 Academic medical appointment scheduler with availability, reminders and Jitsi Meet consultations. Java 21, Spring Boot and PostgreSQL.",
+          "updated_at": "2026-12-18T12:22:09Z",
+          "stargazers_count": 0,
+          "language": "JavaScript"
+        },
+        {
           "full_name": "abdulbasithassan49-beep/medschedule",
           "html_url": "https://github.com/abdulbasithassan49-beep/medschedule",
           "description": "A Web-Based Medical Appointment Scheduling and Medication Reminder System",
@@ -252,14 +260,6 @@
           "updated_at": "2026-09-27T18:22:18Z",
           "stargazers_count": 0,
           "language": "JavaScript"
-        },
-        {
-          "full_name": "suryaprakash2088/HealthCare-Plus",
-          "html_url": "https://github.com/suryaprakash2088/HealthCare-Plus",
-          "description": "Patient healthcare native app with real-time appointment scheduling, encrypted telehealth video consultations, biometric security, Room offline medical records, medication reminders, and patient feedback.",
-          "updated_at": "2026-11-26T15:54:55Z",
-          "stargazers_count": 1,
-          "language": "Kotlin"
         }
       ]
     },
