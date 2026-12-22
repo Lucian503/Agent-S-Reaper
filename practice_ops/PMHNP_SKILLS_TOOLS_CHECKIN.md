@@ -1,6 +1,6 @@
 # CHECK IN (PMHNP Skills + Tools Collector)
 
-- Generated: 2026-12-22 14:29:05 UTC
+- Generated: 2026-12-22 23:27:27 UTC
 - Practice Profile: Solo PMHNP outpatient practice
 
 ## 1) Mission
@@ -14,11 +14,11 @@ Continuously collect and curate skills and tools that improve prior authorizatio
 ## 3) Collected Tools (GitHub Signals)
 ### Prior Authorization + CoverMyMeds Adjacent Workflow Tools
 - Query: `prior authorization healthcare automation`
+- [elenamoseyko/Auto-Approval-Prior-Authorization-ML](https://github.com/elenamoseyko/Auto-Approval-Prior-Authorization-ML) | stars=0 | lang=Jupyter Notebook | updated=2026-12-22T22:18:06Z | Veterinary prior authorization ML case study with an interactive decision simulator. Explore how approval thresholds change risk, human workload and projected costs.
 - [Kris0721/Prior-Authorization-Automation-A-Healthcare-Platform-for-Smart-Queues](https://github.com/Kris0721/Prior-Authorization-Automation-A-Healthcare-Platform-for-Smart-Queues) | stars=0 | lang=TypeScript | updated=2026-12-14T17:52:11Z | An AI-powered healthcare platform that automates prior authorization, verifies documents, tracks approvals, and manages smart patient queues, reducing delays, administrative workload, waiting times, and improving healthcare efficiency.
 - [pniraj310/AuthoFlow](https://github.com/pniraj310/AuthoFlow) | stars=0 | lang=TypeScript | updated=2026-12-19T09:46:32Z | Prior-Authorization-Automation-A-Healthcare-Platform-for-Smart-Queues
 - [secure-traces-ai/healthcare-workflow-automation-research](https://github.com/secure-traces-ai/healthcare-workflow-automation-research) | stars=0 | lang=Unknown | updated=2026-12-18T12:07:41Z | Research brief on healthcare workflow automation (scheduling, prior authorization, claims, documentation) and the security layer that decides whether it holds up at scale.
 - [stack-overflow-survivor/n8n-healthcare](https://github.com/stack-overflow-survivor/n8n-healthcare) | stars=0 | lang=Unknown | updated=2026-12-18T10:43:04Z | Three n8n GPT 4o agents automating patient discharge prior authorization and clinical trial recruitment
-- [vishalvanjani/AI-Powered-Healthcare-Operations-Design-Automation-Using-n8n-main](https://github.com/vishalvanjani/AI-Powered-Healthcare-Operations-Design-Automation-Using-n8n-main) | stars=0 | lang=Unknown | updated=2026-11-26T10:23:35Z | Healthcare automation workflow built with n8n that handles insurance eligibility checks and prior authorization using LLMs, APIs, and webhook orchestration.
 
 ### EHR / FHIR Integration Libraries
 - Query: `fhir python ehr integration`
