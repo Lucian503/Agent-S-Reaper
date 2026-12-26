@@ -1,6 +1,6 @@
 # CHECK IN (PMHNP Skills + Tools Collector)
 
-- Generated: 2026-12-26 06:29:01 UTC
+- Generated: 2026-12-26 13:38:18 UTC
 - Practice Profile: Solo PMHNP outpatient practice
 
 ## 1) Mission
@@ -38,11 +38,11 @@ Continuously collect and curate skills and tools that improve prior authorizatio
 
 ### Medical Coding + Revenue Cycle
 - Query: `medical billing coding automation`
+- [Abdul-Insighht/ai-rcm-automation-platform](https://github.com/Abdul-Insighht/ai-rcm-automation-platform) | stars=0 | lang=Python | updated=2026-12-26T10:42:57Z | AI-powered, human-supervised US Medical Billing & Revenue Cycle Management (RCM) workbench — FHIR R4, 270/271 eligibility, evidence-grounded AI coding, 837P/999/277CA/835 EDI, denials & simulated voice follow-up.
 - [fayyazdvfu-maker/medical-billing-coding-automation](https://github.com/fayyazdvfu-maker/medical-billing-coding-automation) | stars=0 | lang=Python | updated=2026-10-23T03:45:39Z | Open-source Python tools for medical billing claim validation, coding data checks, and configurable review workflows.
 - [vgarg1234/Medical-Website-](https://github.com/vgarg1234/Medical-Website-) | stars=0 | lang=CSS | updated=2026-08-07T14:18:02Z | MedCare Solutions is an AI-powered healthcare platform that streamlines medical billing, coding, provider credentialing, insurance eligibility verification, prior authorization, and revenue cycle management to enhance operational efficiency, ensure compliance, accelerate reimbursements, and improve patient care through intelligent automation.
 - [ncreighton/10b698ff-medical-practice-management-kn](https://github.com/ncreighton/10b698ff-medical-practice-management-kn) | stars=0 | lang=Unknown | updated=2026-08-05T21:40:11Z | HIPAA-compliant Discord bot for instant ICD-10 lookups, medical billing codes, and searchable practice management knowledge base. Keep your clinic organized.
 - [Ogbenibiyi/cpt-code-ghl-automation-n8n](https://github.com/Ogbenibiyi/cpt-code-ghl-automation-n8n) | stars=0 | lang=Unknown | updated=2026-06-29T11:36:11Z | I automated patient intake for a medical group to stop manual CPT code lookups and claim denials. GoHighLevel CRM captures form submissions and routes them to n8n webhooks. An AI agent analyzes the procedure description, determines the correct billing codes, and updates a Google Sheet. This cut out data entry and improved billing accuracy.
-- [zzzDavis/medical-document-automation](https://github.com/zzzDavis/medical-document-automation) | stars=0 | lang=Python | updated=2026-04-30T01:42:46Z | Python-based medical document automation workflow that extracts structured data from clinical notes, including patient info, diagnosis codes, provider details, and treatment plans. Includes validation checks, confidence scoring, and JSON output for reporting, billing, and workflow automation.
 
 ### Patient Intake + Forms Automation
 - Query: `patient intake form automation healthcare`

@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-26 06:29:01 UTC",
+  "generated_at_utc": "2026-12-26 13:38:18 UTC",
   "practice_profile": "Solo PMHNP outpatient practice",
   "collection_goal": "Continuously collect and curate skills and tools that improve prior authorizations, clinical documentation, scheduling, billing readiness, and patient communication workflows.",
   "buckets": [
@@ -146,6 +146,14 @@
       "query": "medical billing coding automation",
       "repos": [
         {
+          "full_name": "Abdul-Insighht/ai-rcm-automation-platform",
+          "html_url": "https://github.com/Abdul-Insighht/ai-rcm-automation-platform",
+          "description": "AI-powered, human-supervised US Medical Billing & Revenue Cycle Management (RCM) workbench \u2014 FHIR R4, 270/271 eligibility, evidence-grounded AI coding, 837P/999/277CA/835 EDI, denials & simulated voice follow-up.",
+          "updated_at": "2026-12-26T10:42:57Z",
+          "stargazers_count": 0,
+          "language": "Python"
+        },
+        {
           "full_name": "fayyazdvfu-maker/medical-billing-coding-automation",
           "html_url": "https://github.com/fayyazdvfu-maker/medical-billing-coding-automation",
           "description": "Open-source Python tools for medical billing claim validation, coding data checks, and configurable review workflows.",
@@ -176,14 +184,6 @@
           "updated_at": "2026-06-29T11:36:11Z",
           "stargazers_count": 0,
           "language": "Unknown"
-        },
-        {
-          "full_name": "zzzDavis/medical-document-automation",
-          "html_url": "https://github.com/zzzDavis/medical-document-automation",
-          "description": "Python-based medical document automation workflow that extracts structured data from clinical notes, including patient info, diagnosis codes, provider details, and treatment plans. Includes validation checks, confidence scoring, and JSON output for reporting, billing, and workflow automation.",
-          "updated_at": "2026-04-30T01:42:46Z",
-          "stargazers_count": 0,
-          "language": "Python"
         }
       ]
     },
