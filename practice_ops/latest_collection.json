@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-29 20:17:47 UTC",
+  "generated_at_utc": "2026-12-30 07:01:10 UTC",
   "practice_profile": "Solo PMHNP outpatient practice",
   "collection_goal": "Continuously collect and curate skills and tools that improve prior authorizations, clinical documentation, scheduling, billing readiness, and patient communication workflows.",
   "buckets": [
@@ -230,6 +230,14 @@
       "query": "medical appointment scheduling reminders",
       "repos": [
         {
+          "full_name": "rehman18-tech/AarogyaMitra",
+          "html_url": "https://github.com/rehman18-tech/AarogyaMitra",
+          "description": "A multilingual, voice-first AI healthcare companion for rural and underserved communities, integrating intelligent medical memory, autonomous appointment scheduling, medication reminders, family coordination and ASHA worker assistance.",
+          "updated_at": "2026-12-29T22:10:53Z",
+          "stargazers_count": 0,
+          "language": "JavaScript"
+        },
+        {
           "full_name": "knarayanareddy/CareBinder",
           "html_url": "https://github.com/knarayanareddy/CareBinder",
           "description": "A caregiver-focused medical organizer that simplifies managing parents/kids: medication schedules, doctor notes, lab results, symptom logs, and appointment reminders",
@@ -260,14 +268,6 @@
           "updated_at": "2026-12-11T16:18:08Z",
           "stargazers_count": 0,
           "language": "Jupyter Notebook"
-        },
-        {
-          "full_name": "Vinay1213143/Healthcare-Appointment-No-Show-Predictor",
-          "html_url": "https://github.com/Vinay1213143/Healthcare-Appointment-No-Show-Predictor",
-          "description": "A Machine Learning classification project that predicts the likelihood of patients missing scheduled medical appointments using patient demographics, appointment details, previous no-shows, and SMS reminders with Support Vector Machine (SVM).",
-          "updated_at": "2026-12-11T12:55:33Z",
-          "stargazers_count": 0,
-          "language": "Python"
         }
       ]
     },
