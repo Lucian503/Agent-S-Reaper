@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-30 07:01:10 UTC",
+  "generated_at_utc": "2026-12-30 19:49:57 UTC",
   "practice_profile": "Solo PMHNP outpatient practice",
   "collection_goal": "Continuously collect and curate skills and tools that improve prior authorizations, clinical documentation, scheduling, billing readiness, and patient communication workflows.",
   "buckets": [
@@ -230,6 +230,14 @@
       "query": "medical appointment scheduling reminders",
       "repos": [
         {
+          "full_name": "Sanj17ibani/MediCare",
+          "html_url": "https://github.com/Sanj17ibani/MediCare",
+          "description": "MediCare is a full-stack MERN healthcare platform featuring a prescription-based medication tracker with automated dosage timelines, real-time browser & audio reminder alarms, doctor appointment scheduling with 24-hour alerts, medical document uploads, secure JWT authentication, and a responsive UI.",
+          "updated_at": "2026-12-30T08:37:05Z",
+          "stargazers_count": 0,
+          "language": "JavaScript"
+        },
+        {
           "full_name": "rehman18-tech/AarogyaMitra",
           "html_url": "https://github.com/rehman18-tech/AarogyaMitra",
           "description": "A multilingual, voice-first AI healthcare companion for rural and underserved communities, integrating intelligent medical memory, autonomous appointment scheduling, medication reminders, family coordination and ASHA worker assistance.",
@@ -260,14 +268,6 @@
           "updated_at": "2026-12-14T15:15:28Z",
           "stargazers_count": 0,
           "language": "HTML"
-        },
-        {
-          "full_name": "webdev282-sudo/MedSchedule-AI",
-          "html_url": "https://github.com/webdev282-sudo/MedSchedule-AI",
-          "description": "AI-powered medical appointment scheduling assistant with Google Calendar integration, waiting-list recovery, and automated email reminders.",
-          "updated_at": "2026-12-11T16:18:08Z",
-          "stargazers_count": 0,
-          "language": "Jupyter Notebook"
         }
       ]
     },

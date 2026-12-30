@@ -1,6 +1,6 @@
 # CHECK IN (PMHNP Skills + Tools Collector)
 
-- Generated: 2026-12-30 07:01:10 UTC
+- Generated: 2026-12-30 19:49:57 UTC
 - Practice Profile: Solo PMHNP outpatient practice
 
 ## 1) Mission
@@ -53,11 +53,11 @@ Continuously collect and curate skills and tools that improve prior authorizatio
 
 ### Scheduling + No-Show Reduction
 - Query: `medical appointment scheduling reminders`
+- [Sanj17ibani/MediCare](https://github.com/Sanj17ibani/MediCare) | stars=0 | lang=JavaScript | updated=2026-12-30T08:37:05Z | MediCare is a full-stack MERN healthcare platform featuring a prescription-based medication tracker with automated dosage timelines, real-time browser & audio reminder alarms, doctor appointment scheduling with 24-hour alerts, medical document uploads, secure JWT authentication, and a responsive UI.
 - [rehman18-tech/AarogyaMitra](https://github.com/rehman18-tech/AarogyaMitra) | stars=0 | lang=JavaScript | updated=2026-12-29T22:10:53Z | A multilingual, voice-first AI healthcare companion for rural and underserved communities, integrating intelligent medical memory, autonomous appointment scheduling, medication reminders, family coordination and ASHA worker assistance.
 - [knarayanareddy/CareBinder](https://github.com/knarayanareddy/CareBinder) | stars=1 | lang=TypeScript | updated=2026-10-01T17:52:45Z | A caregiver-focused medical organizer that simplifies managing parents/kids: medication schedules, doctor notes, lab results, symptom logs, and appointment reminders
 - [Ramisarivelo/medirdv](https://github.com/Ramisarivelo/medirdv) | stars=0 | lang=JavaScript | updated=2026-12-18T12:22:09Z | MediRDV · Academic medical appointment scheduler with availability, reminders and Jitsi Meet consultations. Java 21, Spring Boot and PostgreSQL.
 - [abdulbasithassan49-beep/medschedule](https://github.com/abdulbasithassan49-beep/medschedule) | stars=0 | lang=HTML | updated=2026-12-14T15:15:28Z | A Web-Based Medical Appointment Scheduling and Medication Reminder System
-- [webdev282-sudo/MedSchedule-AI](https://github.com/webdev282-sudo/MedSchedule-AI) | stars=0 | lang=Jupyter Notebook | updated=2026-12-11T16:18:08Z | AI-powered medical appointment scheduling assistant with Google Calendar integration, waiting-list recovery, and automated email reminders.
 
 ### Telehealth Workflow Support
 - Query: `telehealth workflow automation`
